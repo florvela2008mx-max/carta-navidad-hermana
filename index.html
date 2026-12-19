@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Navidad, hermanita ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(135deg,#08251b,#174b34,#071d16);
+  color: white;
+  font-family: Georgia,serif;
+  min-height: 100vh;
+  text-align: center;
+  overflow-x: hidden;
+  padding: 25px 12px;
+}
+
+.snow {
+  position: fixed;
+  top: -30px;
+  color: white;
+  pointer-events: none;
+  z-index: 5;
+  animation: snow linear infinite;
+}
+
+@keyframes snow {
+  to { transform: translateY(110vh) rotate(360deg); }
+}
+
+.card {
+  max-width: 650px;
+  margin: 25px auto;
+  padding: 30px 22px;
+  background: rgba(0,0,0,.48);
+  border: 2px solid #e6c46d;
+  border-radius: 25px;
+  box-shadow: 0 0 35px #d9ac4b35;
+}
+
+h1 {
+  color: #ffdf8a;
+  font-size: clamp(27px,6vw,40px);
+  margin: 15px 0;
+}
+
+h2 {
+  color: #f9d986;
+  margin: 20px 0;
+}
+
+p {
+  line-height: 1.9;
+  margin: 14px 0;
+  font-size: 17px;
+}
+
+.lights {
+  font-size: 27px;
+  animation: shine 1.5s infinite alternate;
+}
+
+@keyframes shine {
+  to { text-shadow: 0 0 20px gold; }
+}
+
+.photo-frame {
+  margin: 25px auto;
+  padding: 9px;
+  max-width: 360px;
+  border: 4px solid #e8c36b;
+  border-radius: 20px;
+  background: #f8e8bb;
+  box-shadow: 0 0 25px #ffdb74;
+  transform: rotate(-1deg);
+}
+
+.photo-frame img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+}
+
+.photo-caption {
+  color: #68451c;
+  font-size: 15px;
+  padding: 12px 3px 5px;
+  font-style: italic;
+}
+
+.tree {
+  font-size: 75px;
+  margin: 15px;
+  animation: swing 3s infinite;
+}
+
+@keyframes swing {
+  50% { transform: rotate(5deg); }
+}
+
+button {
+  padding: 14px 23px;
+  margin: 12px 5px;
+  border: none;
+  border-radius: 30px;
+  background: #e8c36b;
+  color: #183323;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+button:hover {
+  transform: scale(1.06);
+  background: #fff0b7;
+}
+
+.letter {
+  display: none;
+  text-align: left;
+  background: #fff5df;
+  color: #463321;
+  border-radius: 18px;
+  padding: 22px;
+  margin-top: 22px;
+  animation: appear 1s;
+}
+
+.letter p {
+  font-size: 16px;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.surprise {
+  display: none;
+  color: #ffdf8a;
+  font-size: 21px;
+  line-height: 1.8;
+  margin-top: 25px;
+  animation: appear 1s;
+}
+
+footer {
+  color: #f7d98e;
+  margin-top: 30px;
+  font-style: italic;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <div class="lights">✨ 🎄 ✨ 🎄 ✨</div>
+
+  <h1>¡Feliz Navidad, hermanita! ❤️</h1>
+
+  <p>Hoy tengo un regalo muy especial para ti...</p>
+
+  <div class="tree">🎄</div>
+
+  <h2>📸 Un recuerdo especial</h2>
+
+  <div class="photo-frame">
+    <img src="hermana.jpg"
+         alt="Una fotografía especial de mi hermana">
+    <div class="photo-caption">
+      Un recuerdo bonito de alguien increíble ❤️
+    </div>
+  </div>
+
+  <p>
+    Porque una hermana como tú merece
+    una Navidad llena de alegría.
+  </p>
+
+  <button onclick="abrirCarta()">
+    💌 Abrir mi cartita
+  </button>
+
+  <div class="letter" id="carta">
+
+    <h2>Querida hermanita ❤️</h2>
+
+    <p>
+      ¡Feliz Navidad! 🎅🎄
+    </p>
+
+    <p>
+      Hoy quiero recordarte lo mucho que te quiero
+      y lo importante que eres para mí.
+    </p>
+
+    <p>
+      Gracias por ser parte de mi vida, por todos
+      esos momentos que hemos compartido, por las
+      risas, las ocurrencias y hasta por nuestras
+      pequeñas peleas.
+    </p>
+
+    <p>
+      Aunque a veces me desesperes 😂,
+      ¡no te cambiaría por nada del mundo!
+    </p>
+
+    <p>
+      Deseo que esta Navidad te traiga muchísima
+      felicidad, salud, amor, bendiciones y miles
+      de razones para sonreír.
+    </p>
+
+    <p>
+      Que todos tus sueños se hagan realidad
+      y que nunca te falten personas que te quieran
+      y te valoren.
+    </p>
+
+    <p>
+      Recuerda que siempre tendrás en mí a alguien
+      que te quiere, te apoya y desea verte feliz.
+    </p>
+
+    <p>
+      ¡Sigue siendo esa persona maravillosa que eres!
+      ❤️
+    </p>
+
+    <h2>Con muchísimo cariño,</h2>
+    <h2> Ale ❤️</h2>
+
+  </div>
+
+  <button onclick="regalo()">
+    🎁 ¡Tengo otra sorpresa!
+  </button>
+
+  <div class="surprise" id="sorpresa">
+    🎉 ¡SORPRESA! 🎉
+
+    <p>
+      Mi mejor regalo de Navidad no está debajo
+      del árbol...
+    </p>
+
+    <p>
+      ¡Es tener una hermana como tú! ❤️
+    </p>
+
+    <p>
+      Te quiero muchísimo. Nunca lo olvides.
+    </p>
+
+    <div style="font-size:55px">
+      🎁 ❤️ 🎄 🥰
+    </div>
+  </div>
+
+  <button onclick="musica()" id="music">
+    🎵 Activar música
+  </button>
+
+  <footer>
+    Hecho con amor especialmente para ti.
+    <br>
+    Navidad 2026 ❤️
+  </footer>
+
+</div>
+
+<script>
+
+// Nieve navideña
+for(let i=0;i<65;i++){
+  const s=document.createElement("div");
+  s.className="snow";
+  s.innerHTML="❄";
+  s.style.left=Math.random()*100+"vw";
+  s.style.fontSize=(10+Math.random()*18)+"px";
+  s.style.opacity=Math.random();
+  s.style.animationDuration=(5+Math.random()*9)+"s";
+  s.style.animationDelay=Math.random()*8+"s";
+  document.body.appendChild(s);
+}
+
+// Abrir carta
+function abrirCarta(){
+  document.getElementById("carta").style.display="block";
+  document.getElementById("carta").scrollIntoView({
+    behavior:"smooth",
+    block:"center"
+  });
+}
+
+// Abrir regalo
+function regalo(){
+  const s=document.getElementById("sorpresa");
+  s.style.display="block";
+
+  for(let i=0;i<35;i++){
+    const e=document.createElement("div");
+    e.innerHTML=["❤️","✨","🎉","🎄"][Math.floor(Math.random()*4)];
+    e.style.position="fixed";
+    e.style.left=Math.random()*100+"vw";
+    e.style.top="-30px";
+    e.style.fontSize="25px";
+    e.style.pointerEvents="none";
+    e.style.zIndex="10";
+    e.style.transition="transform 3s, opacity 3s";
+    document.body.appendChild(e);
+
+    setTimeout(()=>{
+      e.style.transform="translateY(100vh) rotate(500deg)";
+      e.style.opacity="0";
+    },50);
+
+    setTimeout(()=>e.remove(),3200);
+  }
+
+  s.scrollIntoView({behavior:"smooth"});
+}
+
+// Música: necesita el archivo navidad.mp3
+let audio = new Audio("navidad.mp3");
+audio.loop=true;
+
+async function musica(){
+  const btn=document.getElementById("music");
+
+  try {
+    if(audio.paused){
+      await audio.play();
+      btn.innerHTML="🔇 Pausar música";
+    }else{
+      audio.pause();
+      btn.innerHTML="🎵 Activar música";
+    }
+  } catch(error) {
+    alert("Agrega el archivo navidad.mp3 al repositorio.");
+  }
+}
+
+</script>
+
+</body>
+</html>
